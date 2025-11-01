@@ -1,0 +1,350 @@
+body{
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+}
+.navbar{
+    display: flex;
+    justify-items: center;
+    padding: 30px;
+    background-color: white;
+    text-decoration: none;
+    position:fixed;
+    width: 100%;
+    height: 50px;
+    box-shadow: 5px 5px 5px gray;
+    top: 0;
+    z-index: 100;
+    color: rgb(39, 39, 109);
+}
+.navbar h1{
+    margin-left: 80px;
+}
+div a{
+    color: rgb(39, 39, 109);
+    padding: 10px;
+    text-decoration: none;
+    text-align: center;
+    justify-content: space-around;
+    justify-items: center;
+    margin-left: 10px;
+}
+.aa{
+    margin-left: 500px;
+    padding: 30px;
+    font-size: 17px;
+}
+.aaa:hover{
+    text-decoration: rgb(0, 192, 0) underline;
+}
+.as{
+    padding: 140px;
+    display: flex;
+    justify-items: center;
+    font-size: xx-large;
+    justify-content: space-between;
+    background-color: ghostwhite;
+}
+.ass h1{
+    color: rgb(39, 39, 109);
+}
+.ass p{
+   color: rgb(39, 39, 109); 
+}
+.ass h3{
+    color: rgb(55, 165, 55);
+}
+.ass button{
+    color: white;
+}
+.ass button{
+    padding: 10px;
+    width: 150px;
+    text-align: center;
+    background-color: rgb(32, 209, 32);
+    border: 1px solid rgb(55, 165, 55);
+    color: white;
+    font-size: 20px;
+    border-radius: 10%;
+    box-shadow: 0, 0, 0, 5px rgb(0, 192, 0);
+    margin-top: 10px;
+}
+.f1{
+    display: flex;
+}
+.h1{
+  margin-right: 5px;
+}
+.h2{
+   margin-right: 5px;
+}
+.h3{
+ margin-right: 5px;
+}
+.h4{
+margin-right: 5px;
+}
+
+.h1 a:hover{
+    color: blue;
+}
+.ahm h1{
+    text-align: center;
+    justify-content: center;
+    justify-items: center;
+    text-decoration:  underline rgb(55, 165, 55);
+    color: rgb(39, 39, 109);
+    padding: 10px;
+    font-size: 50px;
+}
+
+.ahm0{
+    text-align: center;
+    display: flex;
+    justify-content: space-around;
+    justify-items: center;
+}
+.ahm1 p{
+    width: 500px;
+    text-align: justify;
+    font-size: 20px;
+    color: rgb(39, 39, 109);
+}
+.ahm2 h2{
+text-align: justify;
+color: rgb(39, 39, 109);
+}
+.fgm{
+    background-color: rgb(39, 39, 109);
+    width: 100%;
+    height: 600px;
+}
+.fgm h1{
+    text-align: center;
+    justify-content: center;
+    justify-items: center;
+    padding: 30px;
+}
+.hos{
+    background-color: white;
+    border: 1px solid white;
+    border-radius: 10%;
+    width: 270px;
+    height: 140px;
+    padding: 30px;
+    box-shadow: 0 4px 15px white;
+    transition-duration: 1s;
+}
+.fari{
+    display: flex;
+    justify-content: space-around;
+    justify-items: center;
+    text-align: center;
+}
+.far{
+    display: flex;
+    justify-content: space-around;
+    justify-items: center;
+    text-align: center;
+    padding: 20px;
+}
+.hos:hover{
+    transform: scaleX(1.1);
+    
+}
+.big1{
+    background-color: rgb(247, 247, 247);
+    width: 100%;
+    height: 920px;
+}
+.mlk{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    padding: 30px;
+
+}
+.bgg{
+    border: 1px solid white;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    box-shadow: 0 4px 15px rgb(199, 196, 196);
+    width: 300px;
+    height: 220px;
+    padding: 30px;
+    border-radius: 10%;
+    transition-duration: 1s;
+}
+.bgg:hover{
+    transform: scaleX(1.1);
+}
+.bgg h2{
+color: rgb(55, 165, 55);
+}
+.bgg p{
+color: rgb(39, 39, 109);
+}
+.bgg1{
+    display: flex;
+    justify-content: space-around;
+    justify-items: center;
+    padding: 30px;
+}
+.kin{
+    text-align: center;
+    justify-content: center;
+    justify-items: center;
+    padding: 30px;
+}
+.king{
+    width: 100%;
+    height: 900px;
+    background-color: rgb(39, 39, 109);
+}
+.kin1 img{
+    text-align: center;
+    justify-content: center;
+    justify-items: center;
+    box-shadow: 0 4px 15px rgb(199, 196, 196);
+    border-radius: 6%;
+    transition-duration: 1s;
+
+}
+.kin1 img:hover{
+    transform: scale(1.09);
+}
+.kin1{
+    text-align: center;
+}
+.name{
+    text-align: center;
+    justify-content: center;
+    justify-items: center;
+    padding: 10px;
+}
+.name h1{
+    font-size: 35px;
+}
+.name button{
+    padding: 10px;
+    width: 170px;
+    height: 50px;
+    border: 1px solid white;
+    border-radius: 6%;
+    background-color: white;
+    color: rgb(39, 39, 109);
+    font-size: large;
+    box-shadow: 0 0px 15px rgb(255, 255, 255);
+    animation: pulse 1s infinite ease-in-out;
+}
+@keyframes pulse{
+    0%{
+transform: scale(1);
+    }
+    50%{
+transform: scale(1.1);
+    }
+    100%{
+transform: scale(1);
+    }
+}
+
+.cal1{
+    text-align: center;
+    justify-content: center;
+    justify-items: center;
+    padding: 30px;
+}
+.cal{
+    width: 100%;
+    height: 700px;
+    background-color: rgb(236, 236, 236);
+    
+}
+.me1{
+    text-align: center;
+    justify-content: center;
+    justify-items: center;
+}
+.me2{
+    display: flex;
+        text-align: center;
+    justify-items: center;
+    justify-content: space-around;
+    border: 2px solid white;
+    border-radius: 10%;
+    box-shadow: 0 0px 15px rgb(210, 206, 206);
+    background-color: white;
+    width: 700px;
+    height: 400px;
+    padding: 30px;
+}
+.me1 input{
+    padding: 10px;
+    margin-top: 20px;
+    width: 300px;
+    background-color: rgb(236, 236, 236);
+    border: 1px solid rgb(244, 244, 244);
+    box-shadow: 0 0px 15px rgb(210, 206, 206);
+}
+.me1 textarea{
+    padding: 10px;
+    margin-top: 20px;
+    width: 300px;
+    background-color: rgb(236, 236, 236);
+    border: 1px solid rgb(244, 244, 244);
+    box-shadow: 0 0px 15px rgb(210, 206, 206);
+}
+.me1 button{
+    padding: 10px;
+    margin-top: 20px;
+    width: 150px;
+    background-color: rgb(236, 236, 236);
+    border: 1px solid rgb(244, 244, 244);
+    box-shadow: 0 0px 15px rgb(210, 206, 206);
+}
+.me1 img{
+    padding: 30px;
+    margin-right: 50px;
+    margin-top: 100px;
+    transition-duration: 1s;
+}
+.me1 img:hover{
+    transform: scaleX(1.9);
+    transform: scaley(1.9);
+}
+.ahmd{
+    text-align: center;
+    justify-content: center;
+    justify-items: center;
+}
+.foter{
+    width: 100%;
+    height: 80px;
+    text-align: center;
+    justify-content: center;
+    justify-items: center;
+    background-color: rgb(39, 39, 109);
+    color: white;
+    padding: 30px;
+}
+.aass{
+    transition-duration: 1s;
+    margin-left: 30px;
+}
+.aass:hover{
+    transform: scale(1.1);
+}
+.fgm h1{
+    text-decoration: underline rgb(55, 165, 55);
+}
+.mlk h1{
+    text-decoration: underline rgb(55, 165, 55);
+}
+.kin h1{
+    text-decoration: underline rgb(55, 165, 55);
+}
+.cal1{
+    text-decoration: underline rgb(55, 165, 55);
+}
+
